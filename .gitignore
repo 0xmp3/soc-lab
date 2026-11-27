@@ -1,0 +1,29 @@
+# Datasets and replay output. Nothing here is committed.
+data/
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.buildenv/
+*.egg-info/
+build/
+dist/
+
+# Test and run artefacts
+.pytest_cache/
+*.ndjson
+*.ndjson.manifest.json
+audit.jsonl
+
+# Held back pending the publisher's permission: the analysis writeup derived from a capture
+# that declares no licence. Same reason there is no label file and no event data here.
+docs/*.local.md
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
